@@ -1,0 +1,5 @@
+{
+  "name": "vibe-ai-st-gemini",
+  "description": "一個採用春天柔和色調與手繪質感設計的個人部落格，結合了 React 的靈活性與 Gemini AI 的文學摘要功能。",
+  "requestFramePermissions": []
+}
